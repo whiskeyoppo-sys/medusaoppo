@@ -1,0 +1,5 @@
+2025-10-27 22:55:19.627 GMT [24444] FATAL:  lock file "postmaster.pid" already exists
+2025-10-27 22:55:19.627 GMT [24444] HINT:  Is another postmaster (PID 23244) running in data directory "/data/data/com.termux/files/usr/var/lib/postgresql"?
+2025-10-28 08:11:06.421 GMT [17046] LOG:  syntax error in file "/data/data/com.termux/files/usr/var/lib/postgresql/postgresql.conf" line 21, near token "maxmemory-policy"
+2025-10-28 08:11:06.435 GMT [17046] LOG:  syntax error in file "/data/data/com.termux/files/usr/var/lib/postgresql/postgresql.conf" line 23, near token """
+2025-10-28 08:11:06.435 GMT [17046] FATAL:  configuration file "/data/data/com.termux/files/usr/var/lib/postgresql/postgresql.conf" contains errors
